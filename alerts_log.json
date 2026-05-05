@@ -1,0 +1,2 @@
+{"timestamp": "2026-05-05T07:19:20.826348Z", "type": "no_alert", "store": "Target Edison (Menlo Park)", "score": 0, "signals": [{"signal": "time_window", "score": 0}, {"signal": "redsky_1357", "score": 0}, {"signal": "state_change_1357", "score": 0}]}
+{"timestamp": "2026-05-05T07:19:20.827101Z", "type": "no_alert", "store": "Target South Plainfield", "score": 0, "signals": [{"signal": "time_window", "score": 0}, {"signal": "redsky_2459", "score": 0}, {"signal": "state_change_2459", "score": 0}]}
